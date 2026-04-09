@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #ffffff;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-header {
+  padding: 20px 40px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2c3e50;
+  letter-spacing: -0.5px;
+}
+
+.login-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 50px;
+}
+
+.login-card {
+  background: white;
+  padding: 48px;
+  border: 1px solid #e0e0e0;
+  width: 100%;
+  max-width: 440px;
+  box-sizing: border-box;
+}
+
+.login-card h1 {
+  margin: 0 0 32px 0;
+  font-size: 42px;
+  font-weight: 300;
+  color: #666;
+  text-align: left;
+}
+
+.input-group {
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.required {
+  color: #e74c3c;
+}
+
+.underlined-input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  padding: 8px 0;
+  font-size: 16px;
+  outline: none;
+  transition: border-bottom-color 0.2s;
+}
+
+.underlined-input:focus {
+  border-bottom-color: #5f6dfb;
+}
+
+.tos-text {
+  font-size: 14px;
+  color: #666;
+  margin: 32px 0 16px 0;
+  text-align: center;
+}
+
+.tos-text a {
+  color: #5f6dfb;
+  text-decoration: underline;
+}
+
+.signin-button {
+  width: 100%;
+  padding: 14px;
+  background-color: #5f6dfb;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-bottom: 24px;
+  transition: background-color 0.2s;
+}
+
+.signin-button:hover {
+  background-color: #4a59e0;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer-link {
+  color: #5f6dfb;
+  text-decoration: underline;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.phone-only {
+  font-size: 12px;
+  color: #999;
+  margin-top: 8px;
+}

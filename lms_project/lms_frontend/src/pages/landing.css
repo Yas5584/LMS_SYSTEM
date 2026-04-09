@@ -1,0 +1,199 @@
+.landing-page {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #333;
+}
+
+.landing-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 80px;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2c3e50;
+  letter-spacing: -0.5px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.login-nav-btn {
+  text-decoration: none;
+  color: #5f6dfb;
+  border: 2px solid #5f6dfb;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.demo-btn {
+  background: #ff5a5f;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.hero-section {
+  background: #5f6dfb;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-badge {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.hero-section h1 {
+  font-size: 56px;
+  line-height: 1.2;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+.underline-text {
+  position: relative;
+  display: inline-block;
+}
+
+.underline-text::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0 5 Q25 10 50 5 T100 5" stroke="%23ffcb05" stroke-width="2" fill="none"/></svg>') repeat-x;
+}
+
+.hero-subheading {
+  font-size: 24px;
+  margin-bottom: 48px;
+}
+
+.role-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 480px;
+  margin-bottom: 40px;
+}
+
+.role-card {
+  background: white;
+  color: #2c3e50;
+  padding: 24px 32px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 20px;
+  cursor: pointer;
+  transition: transform 0.2s;
+  position: relative;
+}
+
+.role-card:hover {
+  transform: translateY(-2px);
+}
+
+.role-icon {
+  font-size: 24px;
+  color: #5f6dfb;
+}
+
+.role-card p {
+  font-size: 20px;
+  margin: 0;
+  flex: 1;
+  text-align: left;
+}
+
+.arrow {
+  color: #5f6dfb;
+  font-size: 24px;
+}
+
+.already-use {
+  font-size: 18px;
+}
+
+.already-use a {
+  color: white;
+  text-decoration: underline;
+}
+
+.trust-bar {
+  padding: 40px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #eee;
+}
+
+.trust-left p {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.trust-right {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.stars {
+  color: #ffcb05;
+  font-size: 24px;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.rating p {
+  font-weight: 600;
+  margin: 0;
+}
+
+.app-badges {
+  display: flex;
+  gap: 16px;
+  font-size: 32px;
+}
